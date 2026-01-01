@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Selector Dropdown</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dropdown-container" id="dropdownContainer">
+      <!-- Header -->
+      <div class="dropdown-header">
+        <span class="dropdown-label">All pages</span>
+        <div class="checkbox-wrapper">
+          <input
+            type="checkbox"
+            id="allPagesCheckbox"
+            class="custom-checkbox"
+          />
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="dropdown-divider">
+        <div class="divider-line"></div>
+      </div>
+
+      <!-- Pages List -->
+      <div class="pages-list" id="pagesList">
+        <div class="page-item">
+          <span class="page-label">Page 1</span>
+          <div class="checkbox-wrapper">
+            <input
+              type="checkbox"
+              id="page1Checkbox"
+              class="custom-checkbox page-checkbox"
+            />
+          </div>
+        </div>
+        <div class="page-item">
+          <span class="page-label">Page 2</span>
+          <div class="checkbox-wrapper">
+            <input
+              type="checkbox"
+              id="page2Checkbox"
+              class="custom-checkbox page-checkbox"
+            />
+          </div>
+        </div>
+        <div class="page-item">
+          <span class="page-label">Page 3</span>
+          <div class="checkbox-wrapper">
+            <input
+              type="checkbox"
+              id="page3Checkbox"
+              class="custom-checkbox page-checkbox"
+            />
+          </div>
+        </div>
+        <div class="page-item">
+          <span class="page-label">Page 4</span>
+          <div class="checkbox-wrapper">
+            <input
+              type="checkbox"
+              id="page4Checkbox"
+              class="custom-checkbox page-checkbox"
+            />
+          </div>
+        </div>
+        <div class="page-item">
+          <span class="page-label">Page 5</span>
+          <div class="checkbox-wrapper">
+            <input
+              type="checkbox"
+              id="page5Checkbox"
+              class="custom-checkbox page-checkbox"
+            />
+          </div>
+        </div>
+        <div class="page-item">
+          <span class="page-label">Page 6</span>
+          <div class="checkbox-wrapper">
+            <input
+              type="checkbox"
+              id="page6Checkbox"
+              class="custom-checkbox page-checkbox"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="dropdown-divider">
+        <div class="divider-line"></div>
+      </div>
+
+      <!-- Done Button -->
+      <div class="button-container">
+        <button class="done-button" id="doneButton">Done</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
